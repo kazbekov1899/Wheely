@@ -9,11 +9,12 @@ scroll acceleration. Trackpads and the Magic Mouse are not affected.
 ## Requirements
 
 - macOS 13 or later
-- Xcode Command Line Tools to build: `xcode-select --install`
+- To build from source, Xcode Command Line Tools: `xcode-select --install`
 
 ## Installation
 
-1. Clone the repository and build the app:
+1. Download `Wheely.zip` from the [latest release](https://github.com/kazbekov1899/Wheely/releases/latest) and unzip it,
+   or build the app yourself:
 
    ```bash
    git clone https://github.com/kazbekov1899/Wheely.git
@@ -21,15 +22,18 @@ scroll acceleration. Trackpads and the Magic Mouse are not affected.
    ./build.sh
    ```
 
-2. Move `build/Wheely.app` to Applications and open it. A mouse icon appears in
+2. Move `Wheely.app` (in `build` if you built it) to Applications and open it. A mouse icon appears in
    the menu bar; there is no window or Dock icon.
+   The downloaded app is not notarized by Apple, so macOS will block the first
+   launch. To allow it, go to System Settings → Privacy & Security and click
+   “Open Anyway”.
 3. Turn Wheely on in System Settings → Privacy & Security → Accessibility.
    If it is not in the list, add it with the “+” button. No restart is needed.
 
 While the icon is dimmed, Wheely is not changing your scrolling: it is either
 turned off or missing the permission.
 
-The app is signed locally, so macOS may stop recognizing it after a rebuild.
+The app is signed locally, so macOS may stop recognizing it after an update or rebuild.
 If that happens, remove Wheely from the Accessibility list with the “−” button
 and add it again.
 
